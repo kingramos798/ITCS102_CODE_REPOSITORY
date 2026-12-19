@@ -1,6 +1,5 @@
 # ==========================================
 # Ramos, King Ramos B.
-# INTERACTIVE LEARNING SYSTEM
 # ITCS102 FINAL PROJECT
 # ALL ACTIVITIES AND CODE CHALLENGES ARE FROM THE GITHUB ACCOUNT OF KING RAMOS B. RAMOS
 # ==========================================
@@ -44,12 +43,12 @@ while True:
 
             elif sub == "2":
                 print("\nEXAMPLE FROM GITHUB:")
-                print('king = "\\"You Only Lived Once.\\"')
+                print('king = "\\"Happy New Year.\\"')
                 print('Be Happy Everytime"')
                 print("print(king)")
 
                 print("\nOUTPUT:")
-                print('"You Only Lived Once." Be Happy Everytime')
+                print('"Happy New Year!." Be Happy Everytime')
                 print("=======================================")
                 print("Ramos github account link: ")
                 print("https://github.com/kingramos798/ITCS102_CODE_REPOSITORY")
@@ -63,7 +62,7 @@ while True:
                 if answer.replace(" ", "") == 'print("Hello,Python!")' or answer.replace(" ", "") == "print('Hello,Python!')":
                     print("CORRECT! Great job!")
                 else:
-                    print("Not quite! Try again.")
+                    print("Engkkk, Try again.")
                     print('Correct answer: print("Hello, Python!")')
 
             elif sub == "4":
@@ -108,8 +107,8 @@ while True:
             elif sub == "2":
                 print("\nEXAMPLE FROM GITHUB:")
 
-                print("male = 14")
-                print("myHeight = 184.2")
+                print("male = 17")
+                print("myHeight = 180.1")
                 print('myName = "King Ramos"')
                 print("isInlove = True")
 
